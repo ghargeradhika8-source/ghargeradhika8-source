@@ -1,6 +1,6 @@
 # Hi there, I'm Radhika Gharge! 👋
 
-### 💻 Computer Engineering Student | C++ | Java | Python | DSA | Aspiring Software Developer
+### 💻 Computer Engineering Student | Aspiring Software Developer
 
 I'm a Direct Second Year B.Tech Computer Engineering student at *DKTE's Textile and Engineering College, Ichalkaranji, India*.
 
